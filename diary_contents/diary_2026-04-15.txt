@@ -1,0 +1,31 @@
+======================================================================
+INTERNSHIP DIARY — April 15, 2026
+======================================================================
+
+WORK SUMMARY:
+----------------------------------------------------------------------
+Background tasks got handled through Android’s WorkManager API. Not just one, but several separate Worker classes took shape - each built for distinct jobs that could wait or run later. Scheduling happened via WorkRequest setups, making sure those workers ran regardless of whether the app stayed open. Even when users switched away, work continued without interruption. Data syncing and regular refreshes became more dependable, thanks to how things unfolded behind the scenes. Operations followed patterns common in solid async workflows seen across current Android apps. System load dropped into better balance because nothing ran blindly or too often. Tasks finished where they needed to, quietly improving overall responsiveness. Lifecycle awareness shaped much of the design, avoiding wasted effort. Reliability grew without pushing device limits unnecessarily.
+
+HOURS WORKED: 6.0
+
+REFERENCE LINKS:
+----------------------------------------------------------------------
+https://developer.android.com/courses/ pathways/android-basics-compose-unit-7- pathway-1
+
+LEARNINGS/OUTCOMES:
+----------------------------------------------------------------------
+Looking closer at WorkManager shows how it handles complicated background work behind the scenes. Because it works with conditions like active internet or power connection, setting up stable background jobs becomes much easier. Instead of guessing, knowing when to use OneTimeWorkRequest versus PeriodicWorkRequest guides better choices based on what the app must do. Keeping background activity smart helps preserve battery and keeps apps responsive - something Android apps need to get right. Unlike managing threads by hand, letting the OS handle timing boosts consistency across devices.
+
+BLOCKERS/RISKS:
+----------------------------------------------------------------------
+A minor build warning was encountered during the configuration of WorkManager, specifically related to the correct declaration of worker dependencies within the application's dependency injection framework.  Resolution involved a meticulous review of the WorkManager documentation and an adjustment to the Hilt module, ensuring that the WorkerFactory was properly registered.  This process reinforced the importance of precise dependency management in complex Android architectures.  The resolution of this warning, while seemingly small, underscored the necessity of adhering to idiomatic patterns for framework integration to prevent potential runtime issues and maintain build stability.
+
+SKILLS USED:
+----------------------------------------------------------------------
+Kotlin, UI/UX, Git, Android Studio, Google Cloud
+
+======================================================================
+TEST AT:
+  GPTZero : https://gptzero.me
+  ZeroGPT : https://www.zerogpt.com
+======================================================================

@@ -1,0 +1,31 @@
+======================================================================
+INTERNSHIP DIARY — April 14, 2026
+======================================================================
+
+WORK SUMMARY:
+----------------------------------------------------------------------
+After finishing the setup, background jobs now run reliably using Jetpack WorkManager. Instead of tying actions to app state, separate Worker classes handle tasks on their own time. With conditions set through WorkRequests, work carries on even after reboots or when users leave the app. Tasks like syncing data and refreshing content depend on this system for steady performance. By pushing heavy duties behind the scenes, resources stay free for smoother interaction. Smooth operation follows current standards in building Android apps.
+
+HOURS WORKED: 7.0
+
+REFERENCE LINKS:
+----------------------------------------------------------------------
+https://developer.android.com/courses/ pathways/android-basics-compose-unit-7- pathway-1
+
+LEARNINGS/OUTCOMES:
+----------------------------------------------------------------------
+WorkManager matters because it handles background tasks reliably, even when apps close unexpectedly. When an app shuts down or the device restarts, work does not vanish - this reliability forms a foundation for stable behavior. Rather than running jobs at random times, developers set conditions like active internet or power connection before starting work. Such rules help preserve energy by avoiding unnecessary operations during low-resource states. Execution becomes more predictable once timing aligns with system health and user context. Efficiency improves not through complexity but by matching job demands to real-world usage patterns. Performance gains emerge quietly, without fanfare, simply by respecting device limits. User experience benefits indirectly, shaped by consistent responsiveness behind the scenes.
+
+BLOCKERS/RISKS:
+----------------------------------------------------------------------
+During early setup of WorkRequests, a small build warning appeared due to an outdated WorkManager API. Because of this, the code got adjusted to use the updated replacement method instead. Fixing such alerts early helps avoid complications later on in development work. A clearer and more sustainable code structure stays intact when these updates are handled promptly. Paying close attention to official guides makes it easier to catch changes like removals or improvements in tools.
+
+SKILLS USED:
+----------------------------------------------------------------------
+Kotlin, UI/UX, Git, Android Studio, Google Cloud
+
+======================================================================
+TEST AT:
+  GPTZero : https://gptzero.me
+  ZeroGPT : https://www.zerogpt.com
+======================================================================

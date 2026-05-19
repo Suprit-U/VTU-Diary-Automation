@@ -1,0 +1,31 @@
+======================================================================
+INTERNSHIP DIARY — April 20, 2026
+======================================================================
+
+WORK SUMMARY:
+----------------------------------------------------------------------
+Starting with a clear idea, turning it into a working Android app follows a step-by-step path. First comes spotting the actual issue, then carefully outlining what the app should do. After that, planning how it looks and works shapes the early stages. Building parts one at a time keeps things manageable. Testing each piece thoroughly helps catch problems early. Getting the app out to users marks a key milestone. Yet improvements continue based on real feedback. Knowing who will use the app guides better choices throughout. Picking the right kind of problem makes the whole effort more relevant. Designing with people in mind from day one sets a strong base. Without focusing on user experience upfront, results often miss the mark.
+
+HOURS WORKED: 6.5
+
+REFERENCE LINKS:
+----------------------------------------------------------------------
+https://www.youtube.com/live/JX3yijxvKrs? si=bR03Cog-Gh1kpLdX
+
+LEARNINGS/OUTCOMES:
+----------------------------------------------------------------------
+Getting to know every part of how a project grows made it clear that following steps matters. Because without seeing the real issue first, what users actually need might be missed. When those needs are spelled out early, the app stands a better chance of being useful later. Rather than jumping into writing code right away, taking time to plan proves far more effective. Stronger apps emerge when each phase has purpose and direction. Without skipping ahead, outcomes improve even if progress feels slower at first.
+
+BLOCKERS/RISKS:
+----------------------------------------------------------------------
+During early project setup, a small build warning about resource efficiency appeared. Because of this, the team looked closely at how `build.gradle` was set up. Instead they followed known methods for handling app assets more carefully. By setting the `android.enableR8` option to `true`, better code shrinking became possible. Then enabling `shrinkResources` removed unneeded files automatically. As a result, the original alert stopped showing. Through this step, cleaner builds proved helpful in day-to-day Android work.
+
+SKILLS USED:
+----------------------------------------------------------------------
+Kotlin, UI/UX, Git, Android Studio, Google Cloud
+
+======================================================================
+TEST AT:
+  GPTZero : https://gptzero.me
+  ZeroGPT : https://www.zerogpt.com
+======================================================================

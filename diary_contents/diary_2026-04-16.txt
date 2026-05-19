@@ -1,0 +1,31 @@
+======================================================================
+INTERNSHIP DIARY — April 16, 2026
+======================================================================
+
+WORK SUMMARY:
+----------------------------------------------------------------------
+Done now: Android Views work together with Jetpack Compose. Inside Compose designs, older View parts were brought in using special tools that keep old features running. Even apps built the classic way can set up Compose pieces without tearing everything down first. Putting modern composable blocks into XML files showed how two different ways of building screens support each other. Starting small, this setup supports gradual use of Jetpack Compose within older View-based apps, keeping the overall structure aligned while ensuring interfaces feel uniform regardless of implementation method. Through hands-on tasks, the tutorial demonstrated ways to connect these separate design strategies effectively.
+
+HOURS WORKED: 6.0
+
+REFERENCE LINKS:
+----------------------------------------------------------------------
+https://developer.android.com/courses/pathways/android-basics-compose-unit-8-pathway-1
+
+LEARNINGS/OUTCOMES:
+----------------------------------------------------------------------
+One major takeaway centers on structure - moving from Android's View system to Jetpack Compose works best with clear organization. Instead of overhauling everything at once, tools like `AndroidView` and `ComposeView` make step-by-step shifts possible. Developers can add Compose elements gradually because these bridges exist between old and new systems. Maintaining legacy features becomes easier while bringing in updated design methods. When older views connect with newer composable functions, handling lifecycles carefully matters more than expected. Watching how data changes flow across boundaries helps avoid instability or slowdowns. Apps stay responsive only if state updates align properly through both worlds. Because embedding runs either way - one inside the other - the platform reveals surprising adaptability. Complex projects often benefit most by mixing approaches rather than choosing just one.
+
+BLOCKERS/RISKS:
+----------------------------------------------------------------------
+During testing of Compose within an older-style app setup, a small build alert appeared due to obsolete Gradle plugin references. Because of this, the `build.gradle` scripts were adjusted - now pointing to current stable releases of both the Android Gradle Plugin and the Jetpack Compose compiler. With these changes, compilation handled traditional View elements together with modern Compose components without conflict. What stood out was how version alignment across dependencies supports smooth builds when mixing recent frameworks with pre-existing codebases. When combining new tools with mature systems, paying close attention to configuration details keeps everything working as intended.
+
+SKILLS USED:
+----------------------------------------------------------------------
+Kotlin, UI/UX, Git, Android Studio, Google Cloud
+
+======================================================================
+TEST AT:
+  GPTZero : https://gptzero.me
+  ZeroGPT : https://www.zerogpt.com
+======================================================================

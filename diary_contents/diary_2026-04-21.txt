@@ -1,0 +1,31 @@
+======================================================================
+INTERNSHIP DIARY — April 21, 2026
+======================================================================
+
+WORK SUMMARY:
+----------------------------------------------------------------------
+Starting with broad concepts, the team moved toward clear plans meant for actual coding work. Because objectives needed clarity, early phases got close attention - defining what success looked like came first. User groups were mapped out carefully, since knowing who would use the app shaped many decisions. What problem the software should fix became clearer through repeated review and discussion. Large parts of the Android build split into separate chunks: one part handled visuals, another managed data flow, while others dealt with storage and background tasks. By designing it this way, updates and fixes later become less tangled. Structure like this supports growth without sacrificing control, fitting long-term needs better than monolithic designs ever could.
+
+HOURS WORKED: 7.0
+
+REFERENCE LINKS:
+----------------------------------------------------------------------
+https://www.youtube.com/live/HNr5qcaW3H8? si=9wwaDwTqY6Jdoh8P
+
+LEARNINGS/OUTCOMES:
+----------------------------------------------------------------------
+Starting strong means laying out the full picture early, much like what you see in standard project guides found online. Before writing even one line of code, it helps to define exactly what the app should achieve and who will use it - that way, features stay on track and match real-world expectations. A smart move? Breaking the work into separate layers: interface, server logic, data storage, and external tools. Working this way allows different people to tackle parts at once, makes checking each piece simpler, and lets some code serve multiple purposes. As a result, building the Android version moves faster and turns out more reliable.
+
+BLOCKERS/RISKS:
+----------------------------------------------------------------------
+During early project configuration, a small compilation notice appeared due to an undeclared visual asset. Cleanup followed, using a custom tool designed to scan then eliminate obsolete files within interface folders. Efficiency improved once empty or duplicated entries were erased from layout and image containers. Following standard mobile coding patterns helped reduce future errors at execution time. Removing clutter early supports smoother updates later in development cycles. Ignoring such hints could slow progress months down the line without clear signs until testing fails. Keeping things tidy now avoids complexity spikes when adding new features next quarter.
+
+SKILLS USED:
+----------------------------------------------------------------------
+Kotlin, UI/UX, Git, Android Studio, Google Cloud
+
+======================================================================
+TEST AT:
+  GPTZero : https://gptzero.me
+  ZeroGPT : https://www.zerogpt.com
+======================================================================

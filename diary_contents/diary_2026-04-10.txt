@@ -1,0 +1,31 @@
+======================================================================
+INTERNSHIP DIARY ENTRY - April 10, 2026
+======================================================================
+
+WORK SUMMARY:
+----------------------------------------------------------------------
+Morning light through the window when work began on pulling user info smoother. Failures in grabbing data used to break things - now they slide into view with soft warnings plus chances to try again. Retrofit handles calls while coroutines run them without freezing the screen. A ViewModel holds what appears where, passing pieces along via StateFlow. Loading spinners rise and fall, errors whisper gently, real details snap into place only when ready. The whole thing breathes better now, less brittle beneath fingers. Starting with local caching meant pulling in the Room Persistence Library to store bits of user info right on device. When there’s shaky internet, that helps keep things moving without delays. Making the profile view snap fast became the main aim - no lag, no waiting. For this, new structure pieces showed up: entities and DAO setup inside Room so data could live locally. Then came tweaks to the ViewModel, shifting its habit to check saved details first instead of reaching out online straight away. A guide focused on Jetpack Compose Navigation cleared up how screen-to-screen data handoffs actually work - an insight already lining up useful for what comes next.
+
+HOURS WORKED: 6.0
+
+REFERENCE LINKS:
+----------------------------------------------------------------------
+https://share.google/SmjnMdxkRKOIN7gib
+
+LEARNINGS/OUTCOMES:
+----------------------------------------------------------------------
+One thing stood out clearly: `StateFlow` handles complicated UI states well within Jetpack Compose. Before this, basic `MutableState` fields were my go-to - yet they struggled when juggling loading indicators, errors, and live data all at once. With `StateFlow`, paired alongside a `ViewModel`, responsibilities split more naturally. Updates flow in a way that feels natural to describe, rather than command. Each time a fresh value appears from `StateFlow`, Compose refreshes only what needs changing, thanks to automatic recomposition. That shift removes chunks of manual tracking code. On another note, keeping `CoroutineScope` under control matters deeply during ViewModel work, especially with API requests involved. Launched inside the right context - `viewModelScope`, for example - coroutines avoid lingering after their purpose ends. When the ViewModel goes away, these tasks stop automatically. Stability improves, resources get freed properly, efficiency follows naturally.
+
+BLOCKERS/RISKS:
+----------------------------------------------------------------------
+One small hiccup appeared during the Room database configuration. Defining entities and DAOs led repeatedly to a compile-time failure tied to an absent primary key. Turns out, the ID property inside `UserEntity` lacked the `@PrimaryKey` marker. Seemingly insignificant - yet enough to halt compilation completely. Around sixty minutes went toward tracing logs, scanning guides, searching threads on Stack Overflow. Relief came only after spotting the exact warning highlighting the unmarked field. Just how much a tiny schema choice might affect builds is worth remembering. A hiccup came up when an interceptor failed to attach - turns out, the DI configuration needed just one glance to sort it.
+
+SKILLS USED:
+----------------------------------------------------------------------
+Kotlin, UI/UX, Git, Android Studio, Google Cloud
+
+======================================================================
+TEST THIS CONTENT AT:
+- GPTZero: https://gptzero.me
+- ZeroGPT: https://www.zerogpt.com
+======================================================================

@@ -1,0 +1,27 @@
+======================================================================
+INTERNSHIP DIARY — April 19, 2026
+======================================================================
+
+WORK SUMMARY:
+----------------------------------------------------------------------
+Later came improvements to how data loads offscreen while the profile view stays responsive. A ViewModel now handles active user information flow, making sure updates survive configuration shifts. Instead of blocking the main thread, background work happens through Kotlin’s coroutine system. Emissions travel via StateFlow, adjusting output based on what the interface currently needs. Network calls reach outward using Retrofit, forming structured queries to remote endpoints. When problems occur - timeouts, unreachable servers - the app reacts without freezing or crashing. Errors pass through handlers that decide fallback behaviors quietly. Saved entries remain accessible even offline, thanks to local storage powered by Room. Schema adjustments allowed space for upcoming profile attributes not yet visible. Fields added today prepare for features arriving later down the path. Now handling transitions from the profile interface to its connected options has become more reliable, keeping navigation predictable. Through smarter setup, the `LazyColumn` composable handles long sets of personal data without unnecessary re-drawing. Smoother performance comes from reducing how often elements refresh themselves during scroll.
+
+HOURS WORKED: 4.0
+
+LEARNINGS/OUTCOMES:
+----------------------------------------------------------------------
+Understanding how `StateFlow` works alongside Jetpack Compose’s state system became clearer through practical observation. Because the composable lifecycle affects data collection, using `collectAsStateWithLifecycle()` helps avoid memory issues by tying subscriptions to component activity. When the interface is inactive, data flow pauses - this keeps performance steady while reducing unnecessary work. Instead of broad try-catch blocks, breaking errors into specific cases within `StateFlow` improves response accuracy during async tasks. Each failure type can then trigger a tailored reaction, making the app less likely to break when server results differ from expectations. As a result, users see meaningful messages rather than blank screens or abrupt closures.
+
+BLOCKERS/RISKS:
+----------------------------------------------------------------------
+An alert appeared during compilation about extra items in the navigation setup. Looking closely at the XML file helped spot destinations not linked anywhere. Those leftover points got cleared out after checking they served no current purpose. Each change was double checked so live flows stayed intact. Even small warnings like this can hide bigger problems later. Cleaning them up supports smoother updates down the line. Tools caught it early, showing how useful careful checks can be.
+
+SKILLS USED:
+----------------------------------------------------------------------
+Kotlin, UI/UX, Git, Android Studio, Google Cloud
+
+======================================================================
+TEST AT:
+  GPTZero : https://gptzero.me
+  ZeroGPT : https://www.zerogpt.com
+======================================================================

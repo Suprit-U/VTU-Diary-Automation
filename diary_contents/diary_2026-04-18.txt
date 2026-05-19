@@ -1,0 +1,27 @@
+======================================================================
+INTERNSHIP DIARY — April 18, 2026
+======================================================================
+
+WORK SUMMARY:
+----------------------------------------------------------------------
+Work on saving user profile information moved forward using Room. With entities now set - handling login details and settings - the database structure reached completion. To keep the interface in sync with underlying data, ViewModel’s connection to StateFlow saw improvements. Instead of passive handling, data flows reactively, shaped by state shifts. Designed around lifecycles, the ViewModel loads and stores user content efficiently. Following MVVM, separation between layers remains clear throughout the process. Working within a coroutine scope allowed non-blocking database tasks during async operations. To move forward, specific DAO components were built - handling create, read, update, delete actions on user data. These pieces later connect to Retrofit, aligning local storage with external sources through smooth sync workflows.
+
+HOURS WORKED: 4.0
+
+LEARNINGS/OUTCOMES:
+----------------------------------------------------------------------
+Looking into how state works in Jetpack Compose shows that `remember` and `mutableStateOf` play key roles inside composable functions. What separates observable state from static values becomes central when designing smooth, reliable interfaces. Instead of pushing updates manually, using `StateFlow` in ViewModels sends changes out automatically. Efficiency comes through continuous flow - components react only when needed. This setup reduces wasted effort, especially with live data or fast-changing screens. Updates arrive on time, not late, not early, just as they should.
+
+BLOCKERS/RISKS:
+----------------------------------------------------------------------
+A build warning appeared, pointing to unused files in the drawable folder. Through careful removal of outdated images and vectors, those extra assets got cleared out. Even small warnings like this can slowly bloat app size and slow down compilation. During hands-on testing, an odd timing behavior showed up when loading data asynchronously. Fixing it involved tightening how coroutines are grouped and controlled. Each database call launched from the ViewModel now stays firmly inside its designated lifecycle zone, avoiding clashes when multiple changes happen at once.
+
+SKILLS USED:
+----------------------------------------------------------------------
+Kotlin, UI/UX, Git, Android Studio, Google Cloud
+
+======================================================================
+TEST AT:
+  GPTZero : https://gptzero.me
+  ZeroGPT : https://www.zerogpt.com
+======================================================================

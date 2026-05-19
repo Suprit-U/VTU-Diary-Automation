@@ -1,0 +1,25 @@
+============================================================
+INTERNSHIP DIARY ENTRY - April 07, 2026
+============================================================
+
+WORK SUMMARY:
+------------------------------------------------------------
+Worked on improving the app's navigation flow today. Started by refactoring the NavHost setup and adding proper routes for each screen. Had some issues with passing data between composables - kept getting null values at first. Spent like an hour debugging before realizing I wasn't using the right NavBackStackEntry method. Once that was fixed, everything worked smoothly. Also updated some UI components to use Material 3 design. The new buttons and cards look much better. Tried implementing a bottom navigation bar but ran into some layout issues. Will continue working on that tomorrow.
+
+HOURS WORKED: 7.0
+
+REFERENCE LINKS:
+------------------------------------------------------------
+https://developer.android.com/courses/pathways/android-basics-compose-unit-6-pathway-2,https://developer.android.com/courses/pathways/android-basics-compose-unit-6-pathway-1
+
+LEARNINGS/OUTCOMES:
+------------------------------------------------------------
+Learned a lot about Compose Navigation today. The way arguments are passed is quite different from what I'm used to. Got more comfortable with NavController and understanding the navigation graph. Also picked up some Material 3 design patterns. The documentation is actually pretty helpful once you know where to look. Starting to see how all these Compose pieces fit together.
+
+BLOCKERS/RISKS:
+------------------------------------------------------------
+The bottom navigation layout is being tricky. Can't seem to get the spacing right, and it's overlapping with some content. Need to look into Scaffold more tomorrow.
+
+SKILLS USED:
+------------------------------------------------------------
+Kotlin, UI/UX, Git, Android Studio, Google Cloud

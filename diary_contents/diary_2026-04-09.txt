@@ -1,0 +1,31 @@
+======================================================================
+INTERNSHIP DIARY ENTRY - April 09, 2026
+======================================================================
+
+WORK SUMMARY:
+----------------------------------------------------------------------
+Before lunch, tweaking the look of the product page took up my time. Not long after starting, the image slider came together using LazyColumn in Jetpack Compose. Scrolling sideways through pictures became possible once that piece worked. Instead of clicking, swiping now moves between photos smoothly. Fetching image links happened in the background thanks to Kotlin coroutines. A fake API stood in place of real data, acting like Retrofit would. Each step forward kept the design clean without extra clutter showing. Holding onto the current image and list setup happens inside a ViewModel using StateFlow, fitting right into our MVVM path. Updates now flow naturally to the screen without extra effort. For local storage, Room slipped in quietly to keep bits of product info nearby when there's no connection. That little bit helps things run even when online access fades. Moving from list to detail view got subtle changes - just enough so transitions feel natural. Passing along the right data behind the scenes made it click. Seeing everything line up through clear, descriptive code brought quiet satisfaction.
+
+HOURS WORKED: 6.0
+
+REFERENCE LINKS:
+----------------------------------------------------------------------
+https://share.google/SmjnMdxkRKOIN7gib
+
+LEARNINGS/OUTCOMES:
+----------------------------------------------------------------------
+Now here’s something clear: StateFlow in Kotlin, used alongside Jetpack Compose, shapes a responsive interface. Not until seeing ViewModel-driven StateFlow trigger automatic UI recomposition did the idea fully click. Because the display layer stays separate from data handling, maintenance gets easier - testing too. As soon as values shift, the screen adjusts on its own; no extra steps needed, just efficiency. What stood out was how neatly MVVM supports this, placing the ViewModel at the center of logic and state control. Because state handling becomes simpler, coordinating between app sections works more smoothly. Grasping these ideas forms the foundation for creating reliable Android apps able to grow over time.
+
+BLOCKERS/RISKS:
+----------------------------------------------------------------------
+Unexpectedly, problems appeared when loading pictures inside the LazyColumn. Though retrieval worked fine, certain images showed up distorted. The root cause? Inconsistent behavior from `Modifier.aspectRatio()` in Jetpack Compose. Since actual image sizes varied once downloaded, layout calculations slipped. Digging deeper revealed a mismatch in how visuals filled their containers. Help came from reading official guides plus scattered forum notes - much like what's found through shared links elsewhere. Key insight: control comes from `contentScale`, not just size hints. Setting it directly to `ContentScale.Crop` fixed alignment across every item. Now each one keeps proportions without stretching. Visually smoother results followed naturally. This fix cleared up the display issue, so the carousel now appears smoother and better finished. A subtle change like this shows how minor elements still play an essential role in shaping how users interact with the interface.
+
+SKILLS USED:
+----------------------------------------------------------------------
+Kotlin, UI/UX, Git, Android Studio, Google Cloud
+
+======================================================================
+TEST THIS CONTENT AT:
+- GPTZero: https://gptzero.me
+- ZeroGPT: https://www.zerogpt.com
+======================================================================

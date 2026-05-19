@@ -1,0 +1,31 @@
+======================================================================
+INTERNSHIP DIARY ENTRY - April 08, 2026
+======================================================================
+
+WORK SUMMARY:
+----------------------------------------------------------------------
+Early hours went straight into shaping how RecipeFinder looks and works. Into Jetpack Compose by mid-morning, focusing hard on how each recipe shows up. Smooth flow matters, so the details now shift better with user moves. Code built with Kotlin, tied together through MVVM for cleaner control. Structure stays light but holds everything in place. Because the ViewModel now shares recipe info through StateFlow, handling live data in Compose feels natural. Fetching extra ingredient details happens via Retrofit, while saved bits stick around thanks to Room storing them offline. Displaying ingredients? That job belongs to LazyColumn - keeps things fluid even when the list grows long. Moving from recipes to their details got smoother after small navigation changes clicked into place. Seeing everything snap together visually made the whole build satisfying, mainly because Compose builds views step by clear step.
+
+HOURS WORKED: 6.0
+
+REFERENCE LINKS:
+----------------------------------------------------------------------
+https://share.google/SmjnMdxkRKOIN7gib
+
+LEARNINGS/OUTCOMES:
+----------------------------------------------------------------------
+One key insight stood out: using StateFlow alongside ViewModel makes handling UI state in Jetpack Compose far more straightforward. Instead of adjusting mutable variables within Composables, watching StateFlow updates triggers automatic UI refreshes - this approach feels smoother. What also became clear was how crucial smart data loading and storage strategies can be. Rather than pulling fresh data each time, reusing cached results improves performance noticeably. Because Retrofit handles network requests while Room manages stored data locally - just like the example shows - loading speeds get noticeably faster. What lies behind smooth apps often comes down to these two tools working quietly in sync. Responsive design? Scalability? Built on choices like this one.
+
+BLOCKERS/RISKS:
+----------------------------------------------------------------------
+Back at square one, the Navigation component showed a small yet stubborn problem - the back button led to an unexpected destination after opening the recipe details. Not following the intended flow, it looped backward too far. Peering through logs and retracing steps revealed a flawed `popUpTo` setting within a navigation action. That moment of clarity came while scanning shared docs that broke down each `popUpTo` behavior plainly. Suddenly, the misstep made sense. Fixing the back navigation meant updating `popUpTo` to point exactly where needed, while setting `inclusive = true`. This small change cleaned up how screens were handled when going back. The app now behaves as expected, without odd jumps or lingering views. Paying close attention to these details made all the difference in practice.
+
+SKILLS USED:
+----------------------------------------------------------------------
+Kotlin, UI/UX, Git, Android Studio, Google Cloud
+
+======================================================================
+TEST THIS CONTENT AT:
+- GPTZero: https://gptzero.me
+- ZeroGPT: https://www.zerogpt.com
+======================================================================

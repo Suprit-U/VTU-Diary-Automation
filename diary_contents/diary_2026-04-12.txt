@@ -1,0 +1,27 @@
+======================================================================
+INTERNSHIP DIARY — April 12, 2026
+======================================================================
+
+WORK SUMMARY:
+----------------------------------------------------------------------
+Right now, work centers on shaping the "My Tasks" screen more clearly, using the existing MVVM setup as a base. Instead of stacking components loosely, the layout now flows through Jetpack Compose’s `LazyColumn`, handling long lists without slowing down. Each change in task status pushes an update to the display, thanks to `StateFlow` managing the ViewModel's output. Behind the scenes, stored data stays consistent because Room checks every entry through carefully designed `Dao` rules. Retrieving tasks at launch happens off the main thread, with coroutines confined safely inside the ViewModel’s life span. This approach replaces older Retrofit integration methods, reducing risks like stalled processes or excess memory use. Efficiency comes not from adding tools but tuning what already exists.
+
+HOURS WORKED: 4.5
+
+LEARNINGS/OUTCOMES:
+----------------------------------------------------------------------
+Grasping how Jetpack Compose handles recomposition became clearer through hands-on experience. When variables not tied to state change inside composables, extra recompositions tend to occur - slowing things down. Because of this, only state-aware containers such as `MutableState` or `StateFlow` should carry data meant for the interface. Working with Kotlin Coroutines in ViewModels revealed their strength in handling background tasks smoothly. Cancelling coroutine jobs when a ViewModel exits turned out essential; otherwise, memory leaks risk building up over time. Keeping track of these lifecycles supports stable, efficient apps on Android devices.
+
+BLOCKERS/RISKS:
+----------------------------------------------------------------------
+An earlier build showed a small alert about turning a `Long` into an `Int` inside a Room entity setup. Though the app kept running, there remained a risk: if task IDs grew larger than what an `Int` supports, information could be lost without notice. To fix it, developers changed how values move through the system - adding clear conversion at the point where new tasks enter the database via the Dao function. Careful handling like this prevents mismatched types from causing trouble later on. It highlighted how paying attention to detail matters, especially when dealing with basic steps in saving data.
+
+SKILLS USED:
+----------------------------------------------------------------------
+Kotlin, UI/UX, Git, Android Studio, Google Cloud
+
+======================================================================
+TEST AT:
+  GPTZero : https://gptzero.me
+  ZeroGPT : https://www.zerogpt.com
+======================================================================

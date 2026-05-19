@@ -1,0 +1,31 @@
+======================================================================
+INTERNSHIP DIARY — April 17, 2026
+======================================================================
+
+WORK SUMMARY:
+----------------------------------------------------------------------
+Done was the building of a hands-on tutorial linking old-style Android Views to Jetpack Compose. Starting with XML layouts, it moved through ViewBinding, then covered how Fragments manage screen transitions. Though based on older techniques, the app built followed common real-world project designs. Instead of replacing everything, new Compose parts were layered into the classic setup. Because changes happened step by step, mixing old and new felt natural. From inside the work, differences between command-driven views and state-based composition became clear. Each method showed strengths depending on context, timing, and team experience. Learning came not from theory alone but from doing actual swaps in working code. While rooted in current tools, the focus stayed on smooth shifts, not full rewrites. Through practice, the path from legacy systems to modern interfaces took shape.
+
+HOURS WORKED: 6.5
+
+REFERENCE LINKS:
+----------------------------------------------------------------------
+https://developer.android.com/courses/ pathways/android-basics-compose-unit-8- pathway-1
+
+LEARNINGS/OUTCOMES:
+----------------------------------------------------------------------
+Learning how imperative View-based UI differs from declarative Jetpack Compose brought clarity. Though developers may know the former well, it demands hands-on control of both state and interface changes. By contrast, Compose reacts to state shifts automatically - cutting repetitive tasks. Even so, knowing older View systems matters when updating legacy apps. Alongside this, blending both frameworks emerged as a workable path forward. One lab exercise showed methods that allow Compose elements to coexist inside traditional layouts. Transitioning piece by piece appears practical rather than risky. Because full rewrites are rarely feasible, mixing approaches makes evolution manageable. Still, grasping each paradigm shapes better decisions down the line. Each method carries trade-offs visible only through direct experience.
+
+BLOCKERS/RISKS:
+----------------------------------------------------------------------
+One small issue appeared while adding Jetpack Compose to an app built on Views, particularly around how composables behave inside a Fragment over time. Because the timing matters, setting the `ComposeView`’s lifecycle owner to match the Fragment fixed the problem. With that adjustment, updates happened at the right moments, and resources cleared properly. Looking closely at how Compose connects to Android’s Activity and Fragment cycles made the difference clear. Without this fix in place, leftover data could accumulate, slowing things down unexpectedly.
+
+SKILLS USED:
+----------------------------------------------------------------------
+Kotlin, UI/UX, Git, Android Studio, Google Cloud
+
+======================================================================
+TEST AT:
+  GPTZero : https://gptzero.me
+  ZeroGPT : https://www.zerogpt.com
+======================================================================

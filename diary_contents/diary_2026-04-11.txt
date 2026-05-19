@@ -1,0 +1,31 @@
+======================================================================
+INTERNSHIP DIARY ENTRY - April 11, 2026
+======================================================================
+
+WORK SUMMARY:
+----------------------------------------------------------------------
+Morning light filled the room as I got tangled in Room - Google’s database tool - for an Android project. Not just tinkering, but threading it into a Jetpack Compose setup already built on MVVM. Instead of starting fresh, I wove new layers into what existed: ViewModels, StateFlow, the whole chain. A quiet push toward making choices stick across launches, like remembering small wishes between sessions. So entities took shape - blueprints for bits of data - with tables forming behind them. Alongside came DAOs, silent messengers that carry questions and answers to the stored records. Then, the hub: AppDatabase, stitched together with care so everything connects without noise. Later, ViewModel shifted its rhythm, now whispering to the DAO instead of holding values alone. Every save, every load slips through this path while the screen watches closely, ready to shift if something updates. That moment when the data stayed put after rebooting the app? Pure quiet win - way better than vanishing into thin air like before. Pieces clicking now, slowly, without fanfare.
+
+HOURS WORKED: 4.0
+
+REFERENCE LINKS:
+----------------------------------------------------------------------
+https://developer.android.com/codelabs/basic-android-kotlin-compose-persisting-data-room?continue=https%3A%2F%2Fdeveloper.android.com%2Fcourses%2Fpathways%2Fandroid-basics-compose-unit-6-pathway-2%23codelab-https%3A%2F%2Fdeveloper.android.com%2Fcodelabs%2Fbasic-android-kotlin-compose-persisting-data-room
+
+LEARNINGS/OUTCOMES:
+----------------------------------------------------------------------
+What stood out most was seeing how Room wraps around SQLite like a thin, helpful layer. Instead of dealing directly with low-level code, it streamlines interactions with the database - fewer mistakes happen this way, implementation moves quicker. One thing became obvious: Room pushes you to keep things separate. Data shape lives in entities, query logic sits in DAOs, coordination happens through the database class. That kind of split makes long-term app upkeep far more manageable. Learning to mark data models as entities using annotations clicked only after trying it hands-on. Writing raw SQL inside @Query tags within the DAO felt strange at first - now it seems straightforward. Structure matters here, even if it adds setup steps up front. This method turns data persistence into something easier to grasp, removing the mystery often tied to it. Definitely one of those essentials every solid Android app builds upon.
+
+BLOCKERS/RISKS:
+----------------------------------------------------------------------
+One small issue appeared during the build process - a recurring warning tied to an outdated Room annotation. This had to do with how `@NonNull` interacts with Kotlin’s built-in null safety features, creating confusion at the boundary between Java frameworks and Kotlin code. Research took a while, pulling up official guides and forum threads alike. The goal: locate the approach best suited to idiomatic Kotlin usage within data models. Clarity came only after reviewing several examples and version-specific notes. Occasionally, tiny compiler hints point toward deeper inefficiencies. Nullable types in Kotlin wear a question mark - like `String?` - to signal possible emptiness. My data access layer needed updates so those optional results would process without errors. Warnings often whisper about tomorrow’s bugs before they fully form. Handling such cases early keeps systems leaner down the line.
+
+SKILLS USED:
+----------------------------------------------------------------------
+Kotlin, UI/UX, Git, Android Studio, Google Cloud
+
+======================================================================
+TEST THIS CONTENT AT:
+- GPTZero: https://gptzero.me
+- ZeroGPT: https://www.zerogpt.com
+======================================================================
